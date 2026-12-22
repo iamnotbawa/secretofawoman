@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <div className="page" style={{textAlign:"center"}}><p className="eyebrow">404</p><h1>This page has moved</h1><p>Return to the collection or speak with us on WhatsApp.</p><Link className="button button-dark" href="/">Back home</Link></div>}
